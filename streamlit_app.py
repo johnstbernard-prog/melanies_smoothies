@@ -8,7 +8,7 @@ conn = st.connection("snowflake", type="snowflake")
 
 df = conn.query("SELECT CURRENT_VERSION() AS VERSION")
 
-st.dataframe(df
+st.dataframe(df)
 
 
 # Write directly to the app
